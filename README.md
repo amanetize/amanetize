@@ -118,18 +118,6 @@ At ASBL I built Database AI with one teammate: an agent that turns plain questio
 
 Got a minute? Sneak past the guards in **[Night Heist](https://night-heist.nexin.workers.dev)**. No account needed.
 
-Or play me at tic-tac-toe right here. You're ❌: click an empty square, GitHub opens an issue with your move, press **Create**, and my bot answers within a minute.
-
-<!-- GAME:START -->
-<table>
-<tr><td align="center" width="64" height="64"><a href="https://github.com/amanetize/amanetize/issues/new?title=ttt%7C0&body=Press+Create+to+play+this+square.">⬜</a></td><td align="center" width="64" height="64"><a href="https://github.com/amanetize/amanetize/issues/new?title=ttt%7C1&body=Press+Create+to+play+this+square.">⬜</a></td><td align="center" width="64" height="64"><a href="https://github.com/amanetize/amanetize/issues/new?title=ttt%7C2&body=Press+Create+to+play+this+square.">⬜</a></td></tr>
-<tr><td align="center" width="64" height="64"><a href="https://github.com/amanetize/amanetize/issues/new?title=ttt%7C3&body=Press+Create+to+play+this+square.">⬜</a></td><td align="center" width="64" height="64"><a href="https://github.com/amanetize/amanetize/issues/new?title=ttt%7C4&body=Press+Create+to+play+this+square.">⬜</a></td><td align="center" width="64" height="64"><a href="https://github.com/amanetize/amanetize/issues/new?title=ttt%7C5&body=Press+Create+to+play+this+square.">⬜</a></td></tr>
-<tr><td align="center" width="64" height="64"><a href="https://github.com/amanetize/amanetize/issues/new?title=ttt%7C6&body=Press+Create+to+play+this+square.">⬜</a></td><td align="center" width="64" height="64"><a href="https://github.com/amanetize/amanetize/issues/new?title=ttt%7C7&body=Press+Create+to+play+this+square.">⬜</a></td><td align="center" width="64" height="64"><a href="https://github.com/amanetize/amanetize/issues/new?title=ttt%7C8&body=Press+Create+to+play+this+square.">⬜</a></td></tr>
-</table>
-
-Score so far: you all 0, bot 0, draws 0. Last players: nobody yet.
-<!-- GAME:END -->
-
 ---
 
 That's the whole page. Say hi at [workingbotaman@gmail.com](mailto:workingbotaman@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/amanetize/).
