@@ -18,7 +18,7 @@
 ### TL;DR
 
 - I'm a Software Engineer (Data Science) at ASBL in Hyderabad. Most days that means LLM pipelines, a natural-language-to-SQL agent and ML models running in production.
-- Outside work I build things end to end: PC games in the browser, native Mac and Android apps, voice ML, a stealth game.
+- Outside work I build things end to end: PC games in the browser, native Mac and Android apps, voice ML.
 - I trust evals more than demos, so every project below says how I checked it.
 - Two first prizes: Smart India Hackathon 2023 and KSP Datathon 2024.
 
@@ -54,7 +54,7 @@ Give it documents and an AI answer. It splits the answer into claims and labels 
 <td>
 <b>Nexin</b><br>
 I wanted my Android phone to work with my Mac the way an iPhone does. So I wrote two native apps in Swift and Kotlin and my own wire protocol, encrypted with Noise. Notifications with reply, one-time codes, calls, files and clipboard both ways. Early alpha, GPL-3.0.<br>
-<a href="https://nexin.pages.dev">Download site</a> · repo going public soon
+Repo going public soon
 </td>
 </tr>
 <tr>
@@ -71,14 +71,6 @@ Publishing soon
 <b>Banjo</b><br>
 A trip planner where research agents work in parallel, budgets and routes are checked in code, and a person approves the plan. Plans waiting for review survive restarts, and models fail over across providers.<br>
 Publishing soon
-</td>
-</tr>
-<tr>
-<td width="300"><img src="https://raw.githubusercontent.com/amanetize/amanetize/main/assets/art-night-heist.svg" width="280" alt=""></td>
-<td>
-<b>Night Heist</b><br>
-A one-minute stealth game. Every run is replayed on the server step by step, so a faked escape doesn't count. Each night the guards move onto the routes most players escaped by. All on Cloudflare's free plan.<br>
-<a href="https://night-heist.nexin.workers.dev">Play</a>
 </td>
 </tr>
 </table>
@@ -112,11 +104,11 @@ At ASBL I built Database AI with one teammate: an agent that turns plain questio
 
 </td></tr></table>
 
-### Play a round
+### Kitchen's closed
 
-<a href="https://night-heist.nexin.workers.dev"><img src="https://night-heist.nexin.workers.dev/card.svg" alt="Night Heist: tonight's guards and escapes" width="100%"></a>
+I'm cooking so**meth**ing. Currently 99.1% pure.
 
-Got a minute? Sneak past the guards in **[Night Heist](https://night-heist.nexin.workers.dev)**. No account needed.
+No half measures.
 
 ---
 
