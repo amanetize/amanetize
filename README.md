@@ -88,7 +88,7 @@ At ASBL I built Database AI with one teammate: an agent that turns plain questio
 **Pushed lately**
 
 <!-- RECENT:START -->
-- [claude-skills](https://github.com/amanetize/claude-skills) · Dec 28, 2026
+- [claude-skills](https://github.com/amanetize/claude-skills) · Jan 1, 2027
 - [grounded-or-not](https://github.com/amanetize/grounded-or-not) · Dec 28, 2026
 - [wasmr](https://github.com/amanetize/wasmr) · Dec 26, 2026
 - [payment-matcher](https://github.com/amanetize/payment-matcher) · Dec 18, 2026
